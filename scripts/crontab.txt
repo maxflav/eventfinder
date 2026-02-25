@@ -1,0 +1,13 @@
+# Bay Area Family Events Notifier - Cron Jobs
+# Copy these to your crontab with: crontab -e
+#
+# Alternative to running the scheduler daemon. Use either cron OR systemd, not both.
+
+# Run event collection daily at 6:00 AM Pacific
+0 6 * * * cd /opt/eventfinder && /opt/eventfinder/venv/bin/python main.py run >> /opt/eventfinder/logs/cron.log 2>&1
+
+# Send weekly digest on Sunday at 8:00 AM Pacific
+0 8 * * 0 cd /opt/eventfinder && /opt/eventfinder/venv/bin/python main.py digest >> /opt/eventfinder/logs/cron.log 2>&1
+
+# Optional: Run an extra collection on Friday evening to catch weekend events
+0 18 * * 5 cd /opt/eventfinder && /opt/eventfinder/venv/bin/python main.py run >> /opt/eventfinder/logs/cron.log 2>&1

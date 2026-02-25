@@ -1,0 +1,35 @@
+# Core
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+feedparser>=6.0.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# Telegram
+python-telegram-bot>=20.0
+
+# LLM providers
+openai>=1.0.0
+anthropic>=0.18.0
+
+# Scheduling
+schedule>=1.2.0
+
+# Date/time handling
+python-dateutil>=2.8.0
+pytz>=2024.1
+
+# Fuzzy matching for deduplication
+rapidfuzz>=3.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Async support
+aiohttp>=3.9.0
+asyncio-throttle>=1.0.0
+
+# HTML parsing helpers
+html2text>=2024.2.0
